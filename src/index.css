@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hind Siliguri", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif Bengali", "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-red: #E50914;
+  --color-brand-bg: #090a0f;
+  --color-brand-surf: #121319;
+  --color-brand-card: #161720;
+  --color-brand-border: #232530;
+}
+
+body {
+  background-color: #090a0f;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+}
+
+/* Redefine global headings with serif for that authentic editorial look */
+header, h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: var(--font-serif) !important;
+}
+
+/* Modern smooth rounded corners for professional design */
+.card, .button, button, input, textarea, select {
+  border-radius: 12px !important;
+}
+
+/* Sharp high contrast borders with modern colors */
+.border-brand-border {
+  border-color: #232530 !important;
+}
+
+.bg-brand-bg {
+  background-color: #090a0f !important;
+}
+
+.bg-brand-surf {
+  background-color: #121319 !important;
+}
+
+.bg-brand-card {
+  background-color: #161720 !important;
+  border: 1px solid #232530 !important;
+}
+
+/* Protect white text on banner overlays */
+#hero-banner *, .hero *, .thumbnail-container *, .absolute.bg-brand-red, .absolute span {
+  color: #ffffff !important;
+}
+
+#hero-banner .text-brand-red, .hero .text-brand-red {
+  color: #E50914 !important;
+}
+
+/* Custom interactive active links and borders */
+.border-gray-200 {
+  border-color: #232530 !important;
+}
+
+.bg-brand-red {
+  background-color: #E50914 !important;
+}
+
+.text-brand-red {
+  color: #E50914 !important;
+}
+
+/* Fixed spacing and style for video players and ads dashed box */
+.ad-box {
+  background: #121319;
+  border: 2px dashed #232530;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a1a1aa;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Custom scrollbars suitable for refined dark palette */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090a0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232530;
+  border: 1px solid #090a0f;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f4254;
+}
+
+/* Specific styling for the portal mobile bottom nav */
+#mobile-navigation-bar {
+  background-color: #0c0c12 !important;
+  border-top: 1px solid #232530 !important;
+}
+#mobile-navigation-bar button {
+  color: #a1a1aa !important;
+}
+#mobile-navigation-bar button.text-brand-red {
+  color: #E50914 !important;
+}
+

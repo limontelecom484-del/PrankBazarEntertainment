@@ -1,0 +1,6 @@
+{
+  "name": "Prank Bazar Entertainment",
+  "description": "বাংলা নাটক, কমেডি, ড্রামা ও ওয়েব সিরিজ দেখার সবচেয়ে জনপ্রিয় এবং আকর্ষণীয় বিনোদন মাধ্যম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
